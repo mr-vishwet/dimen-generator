@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="dimen_key" translatable="false">Dimen-360dp</string>
+    <dimen name="bottom_sheet_height">360dp</dimen>
+
+        <dimen name="x1dp">0.39dp</dimen>
+        <dimen name="x2dp">0.79dp</dimen>
+        <dimen name="x3dp">1.18dp</dimen>
+        <dimen name="x4dp">1.57dp</dimen>
+        <dimen name="x5dp">1.96dp</dimen>
+        <dimen name="x6dp">2.35dp</dimen>
+        <dimen name="x7dp">2.75dp</dimen>
+        <dimen name="x8dp">3.13dp</dimen>
+        <dimen name="x9dp">3.53dp</dimen>
+        <dimen name="x10dp">3.92dp</dimen>
+
+        <dimen name="x15dp">5.88dp</dimen>
+        <dimen name="x20dp">7.84dp</dimen>
+        <dimen name="x25dp">9.80dp</dimen>
+        <dimen name="x30dp">11.76dp</dimen>
+        <dimen name="x35dp">13.72dp</dimen>
+        <dimen name="x40dp">15.68dp</dimen>
+        <dimen name="x45dp">17.64dp</dimen>
+        <dimen name="x50dp">19.60dp</dimen>
+        <dimen name="x55dp">21.56dp</dimen>
+        <dimen name="x60dp">23.52dp</dimen>
+
+        <dimen name="x65dp">25.48dp</dimen>
+        <dimen name="x70dp">27.44dp</dimen>
+        <dimen name="x75dp">29.40dp</dimen>
+        <dimen name="x80dp">31.36dp</dimen>
+        <dimen name="x85dp">33.32dp</dimen>
+        <dimen name="x90dp">35.28dp</dimen>
+        <dimen name="x95dp">37.24dp</dimen>
+        <dimen name="x100dp">39.20dp</dimen>
+        <dimen name="x105dp">41.16dp</dimen>
+        <dimen name="x110dp">43.12dp</dimen>
+
+        <dimen name="x115dp">45.08dp</dimen>
+        <dimen name="x120dp">47.04dp</dimen>
+        <dimen name="x125dp">49.00dp</dimen>
+        <dimen name="x130dp">50.96dp</dimen>
+        <dimen name="x135dp">52.92dp</dimen>
+        <dimen name="x140dp">54.88dp</dimen>
+        <dimen name="x145dp">56.84dp</dimen>
+        <dimen name="x150dp">58.80dp</dimen>
+        <dimen name="x155dp">60.76dp</dimen>
+        <dimen name="x160dp">62.72dp</dimen>
+
+        <dimen name="x165dp">64.68dp</dimen>
+        <dimen name="x170dp">66.64dp</dimen>
+        <dimen name="x175dp">68.60dp</dimen>
+        <dimen name="x180dp">70.56dp</dimen>
+        <dimen name="x185dp">72.52dp</dimen>
+        <dimen name="x190dp">74.48dp</dimen>
+        <dimen name="x195dp">76.44dp</dimen>
+        <dimen name="x200dp">78.40dp</dimen>
+        <dimen name="x205dp">80.36dp</dimen>
+        <dimen name="x210dp">82.32dp</dimen>
+
+        <dimen name="x215dp">84.28dp</dimen>
+        <dimen name="x220dp">86.24dp</dimen>
+        <dimen name="x225dp">88.20dp</dimen>
+        <dimen name="x230dp">90.16dp</dimen>
+        <dimen name="x235dp">92.12dp</dimen>
+        <dimen name="x240dp">94.08dp</dimen>
+        <dimen name="x245dp">96.04dp</dimen>
+        <dimen name="x250dp">98.00dp</dimen>
+        <dimen name="x255dp">99.96dp</dimen>
+        <dimen name="x260dp">101.92dp</dimen>
+
+        <dimen name="x265dp">103.88dp</dimen>
+        <dimen name="x270dp">105.84dp</dimen>
+        <dimen name="x275dp">107.80dp</dimen>
+        <dimen name="x280dp">109.76dp</dimen>
+        <dimen name="x285dp">111.72dp</dimen>
+        <dimen name="x290dp">113.68dp</dimen>
+        <dimen name="x295dp">115.64dp</dimen>
+        <dimen name="x300dp">117.60dp</dimen>
+
+        <dimen name="x305dp">119.56dp</dimen>
+        <dimen name="x310dp">121.52dp</dimen>
+        <dimen name="x315dp">123.48dp</dimen>
+        <dimen name="x320dp">125.44dp</dimen>
+        <dimen name="x325dp">127.40dp</dimen>
+        <dimen name="x330dp">129.36dp</dimen>
+        <dimen name="x335dp">131.32dp</dimen>
+        <dimen name="x340dp">133.28dp</dimen>
+        <dimen name="x345dp">135.24dp</dimen>
+        <dimen name="x350dp">137.20dp</dimen>
+
+        <dimen name="x355dp">139.16dp</dimen>
+        <dimen name="x360dp">141.12dp</dimen>
+        <dimen name="x365dp">143.08dp</dimen>
+        <dimen name="x370dp">145.04dp</dimen>
+        <dimen name="x375dp">147.00dp</dimen>
+        <dimen name="x380dp">148.96dp</dimen>
+        <dimen name="x385dp">150.92dp</dimen>
+        <dimen name="x390dp">152.88dp</dimen>
+        <dimen name="x395dp">154.84dp</dimen>
+        <dimen name="x400dp">156.80dp</dimen>
+
+        <dimen name="x405dp">158.76dp</dimen>
+        <dimen name="x410dp">160.72dp</dimen>
+        <dimen name="x415dp">162.68dp</dimen>
+        <dimen name="x420dp">164.64dp</dimen>
+        <dimen name="x425dp">166.60dp</dimen>
+        <dimen name="x430dp">168.56dp</dimen>
+        <dimen name="x435dp">170.52dp</dimen>
+        <dimen name="x440dp">172.48dp</dimen>
+        <dimen name="x445dp">174.44dp</dimen>
+        <dimen name="x450dp">176.40dp</dimen>
+
+        <dimen name="x455dp">178.36dp</dimen>
+        <dimen name="x460dp">180.32dp</dimen>
+        <dimen name="x465dp">182.28dp</dimen>
+        <dimen name="x470dp">184.24dp</dimen>
+        <dimen name="x475dp">186.20dp</dimen>
+        <dimen name="x480dp">188.16dp</dimen>
+        <dimen name="x485dp">190.12dp</dimen>
+        <dimen name="x490dp">192.08dp</dimen>
+        <dimen name="x495dp">194.04dp</dimen>
+        <dimen name="x500dp">196.00dp</dimen>
+
+        <dimen name="x10sp">3.92sp</dimen>
+        <dimen name="x11sp">4.31sp</dimen>
+        <dimen name="x12sp">4.71sp</dimen>
+        <dimen name="x13sp">5.09sp</dimen>
+        <dimen name="x14sp">5.49sp</dimen>
+        <dimen name="x15sp">5.88sp</dimen>
+        <dimen name="x16sp">6.27sp</dimen>
+        <dimen name="x17sp">6.67sp</dimen>
+        <dimen name="x18sp">7.05sp</dimen>
+        <dimen name="x19sp">7.45sp</dimen>
+
+        <dimen name="x20sp">7.84sp</dimen>
+        <dimen name="x21sp">8.23sp</dimen>
+        <dimen name="x22sp">8.62sp</dimen>
+        <dimen name="x23sp">9.02sp</dimen>
+        <dimen name="x24sp">9.41sp</dimen>
+        <dimen name="x25sp">9.80sp</dimen>
+        <dimen name="x26sp">10.19sp</dimen>
+        <dimen name="x27sp">10.59sp</dimen>
+        <dimen name="x28sp">10.97sp</dimen>
+        <dimen name="x29sp">11.37sp</dimen>
+
+        <dimen name="x30sp">11.76sp</dimen>
+        <dimen name="x31sp">12.15sp</dimen>
+        <dimen name="x32sp">12.54sp</dimen>
+        <dimen name="x33sp">12.94sp</dimen>
+        <dimen name="x34sp">13.33sp</dimen>
+        <dimen name="x35sp">13.72sp</dimen>
+        <dimen name="x36sp">14.11sp</dimen>
+        <dimen name="x37sp">14.51sp</dimen>
+        <dimen name="x38sp">14.89sp</dimen>
+        <dimen name="x39sp">15.29sp</dimen>
+
+        <dimen name="x40sp">15.68sp</dimen>
+        <dimen name="x41sp">16.07sp</dimen>
+        <dimen name="x42sp">16.46sp</dimen>
+        <dimen name="x43sp">16.86sp</dimen>
+        <dimen name="x44sp">17.25sp</dimen>
+        <dimen name="x45sp">17.64sp</dimen>
+        <dimen name="x46sp">18.03sp</dimen>
+        <dimen name="x47sp">18.43sp</dimen>
+        <dimen name="x48sp">18.82sp</dimen>
+        <dimen name="x49sp">19.21sp</dimen>
+        <dimen name="x50sp">19.60sp</dimen>
+
+        <dimen name="x500sp">196.00sp</dimen>
+        <dimen name="x475sp">186.20sp</dimen>
+        <dimen name="x450sp">176.40sp</dimen>
+        <dimen name="x425sp">166.60sp</dimen>
+        <dimen name="x400sp">156.80sp</dimen>
+        <dimen name="x350sp">137.20sp</dimen>
+        <dimen name="x325sp">127.40sp</dimen>
+        <dimen name="x300sp">117.60sp</dimen>
+        <dimen name="x275sp">107.80sp</dimen>
+        <dimen name="x250sp">98.00sp</dimen>
+        <dimen name="x200sp">78.40sp</dimen>
+        <dimen name="x175sp">68.60sp</dimen>
+        <dimen name="x160sp">62.72sp</dimen>
+        <dimen name="x150sp">58.80sp</dimen>
+        <dimen name="x125sp">49.00sp</dimen>
+        <dimen name="x100sp">39.20sp</dimen>
+
+</resources>
